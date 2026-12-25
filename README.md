@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/assets/cs101-copilot-logo.png" alt="CS101_Copilot" width="340" />
+  <img src="frontend/assets/cs101-copilot-logo.png" alt="CS101_Copilot" width="400" />
 </p>
 
 <p align="center">
@@ -65,52 +65,6 @@ CS101_Copilot 是面向大湾区大学计算机科学导论（CS101）课程开�
 | 内容渲染 | Markdown、MathJax、D3 |
 | 存储 | 本地 JSON、ChromaDB |
 
-## 项目结构
-
-```text
-backend/
-  main.py                    # Flask 路由
-  rag_service.py             # RAG 与学习工具
-  rag_models.py              # 请求和响应模型
-  model_client.py            # 模型调用
-  baidu_digital_human_client.py
-  digital_human_service.py
-  digital_human_store.py
-  conversation_store.py      # 对话存储
-  notebook_store.py          # 笔记本存储
-  notebook_service.py        # 笔记服务
-  settings_store.py          # 用户设置
-  config/
-    local_models.json
-    siliconflow_models.json
-    model_tasks.json
-    prompts.json
-
-frontend/
-  index.html
-  styles.css
-  app.js
-  js/
-    digital-human.js
-    state.js
-    api.js
-    course-slides.js
-    markdown.js
-    learning-tools.js
-    mindmap.js
-    chat-rendering.js
-    chat-flow.js
-    notebook-data.js
-    notebook-editor.js
-    notebook-autocomplete.js
-    notebook-toolbar.js
-
-chroma_db/
-course_data/
-course_slide/
-backend/digital_human_media/
-```
-
 ## 快速开始
 
 安装依赖：
@@ -118,7 +72,6 @@ backend/digital_human_media/
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r backend/requirements.txt
-# 部分依赖安装可能需要配置代理或镜像
 ```
 
 启动服务：
@@ -157,6 +110,7 @@ CHROMA_COLLECTION_NAME=cs101_course_markdown
 EMBEDDING_MODEL=BAAI/bge-m3
 HF_ENDPOINT=https://hf-mirror.com
 
+# 数字人部分为可选内容
 BAIDU_DH_AUTHORIZATION=
 BAIDU_DH_BASE_URL=https://open.xiling.baidu.com
 BAIDU_DH_FIGURE_ID=2646047
@@ -186,15 +140,10 @@ backend/config/prompts.json
 backend/user_settings.json
 ```
 
-## 开源许可
+## 开发者
 
-本项目基于 GNU General Public License v2.0 or later 发布。详见 [LICENSE](LICENSE)。
-
-## 作者
-
-- [Sirui Liang](https://astra-ranger.github.io/) 
-- [Bohan Deng](https://bohan.bohandeng102647.workers.dev/)
-- Weinan Guan
+- [梁思睿](https://siruuui.github.io/) 
+- [邓柏瀚](https://bohan.bohandeng102647.workers.dev/)
 
 ## 致谢
 
